@@ -82,3 +82,16 @@ print("Linguagens:\n\tPython\n\tC\n\tJavaScript")
 # Neste exemplo, usamos \n para criar quebras de linha entre cada linguagem de programação e \t para adicionar uma tabulação antes de cada linguagem. O resultado é uma saída formatada que apresenta as linguagens de programação de maneira organizada e fácil de ler, com cada linguagem em uma linha
 # separada e com uma tabulação para destacar cada item da lista. O uso combinado de \n e \t permite que você crie saídas mais estruturadas e visualmente agradáveis em Python, facilitando a leitura e compreensão das informações apresentadas.
 
+# Evitando erros de sintaxe
+
+# Ao trabalhar com strings em Python, é importante evitar erros de sintaxe, como esquecer de
+fechar as aspas ou usar aspas de forma inconsistente. Certifique-se de que cada string seja delimitada por aspas correspondentes e que todas as aspas sejam fechadas corretamente para evitar erros de sintaxe.
+# Exemplo de erro de sintaxe
+# mensagem = "Hello, World!  # Esqueci de fechar as aspas
+# print(mensagem)
+# Neste exemplo, o código resultará em um erro de sintaxe porque a string "Hello, World! não foi fechada corretamente com aspas. Para corrigir esse erro, certifique
+
+mensagem = "One of Python's streengthis is its diverse community."
+print(mensagem)
+# Neste exemplo, usamos aspas duplas para delimitar a string, o que permite incluir uma apóstrofe (') dentro da string sem causar um erro de sintaxe. Se tivéssemos usado aspas simples para delimitar a string, teríamos que escapar a apóstrofe usando uma barra invertida (\) para evitar um erro de sintaxe. O uso consistente de aspas e a atenção aos detalhes ao trabalhar com strings são essenciais para evitar erros de sintaxe em Python.
+
